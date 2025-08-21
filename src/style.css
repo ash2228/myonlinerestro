@@ -1,0 +1,74 @@
+/*@import "tailwindcss";*/
+/* Custom styles can be added here */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+/* Animation for the hero section */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content > * {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.hero-content > div:first-child {
+    animation-delay: 0.2s;
+}
+
+.hero-content > div:last-child {
+    animation-delay: 0.4s;
+}
+
+/* Custom checkbox styling for the dropdown */
+.dropdown-content .checkbox {
+    border-radius: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero-content {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    .card {
+        margin-top: 2rem;
+    }
+}
+
+/* Pricing card hover effect */
+.card:not(.bg-primary):hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Testimonial card styling */
+.testimonial-card {
+    border-left: 4px solid #3B82F6;
+}
+
+:root {
+    --p: 39 91% 48%; /* Primary: orange (from stars & chef hat) */
+    --s: 39 91% 48%; /* Secondary: black (from text & borders) */
+    --b1: 45 71% 94%; /* Base background: cream */
+}
